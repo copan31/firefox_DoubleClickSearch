@@ -1,21 +1,27 @@
 {
-  "manifest_version": 2,
+  "manifest_version": 3,
   "name": "DoubleClickSearch",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "author": "kppk05",
 
-  "description": "Search selected text by double click.",
-  "homepage_url": "https://addons.mozilla.org/ja/firefox/addon/doubleclicksearch/",
+  "description": "Search selected text in a new tab by double right-click.",
+  "homepage_url": "https://github.com/copan31/firefox_DoubleClickSearch",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "doubleClickSearch@gmail.com",
+      "strict_min_version": "111.0"
+    }
+  },
   "icons": {
     "64": "icons/icon-doubleclicksearch-64.png"
   },
   "content_scripts": [
-      {
-          "matches": [ "*://*/*" ],
-          "js": [
-            "content-scripts/content-doubleclicksearch.js"
-           ]
-      }
+    {
+      "matches": [ "*://*/*" ],
+      "js": [
+        "content-scripts/content-doubleclicksearch.js"
+      ]
+    }
   ],
   "background": {
     "scripts": [
@@ -23,7 +29,6 @@
     ]
   },
   "permissions": [
-    "tabs",
     "search"
   ]
 }
