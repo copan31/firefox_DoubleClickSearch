@@ -24,7 +24,7 @@ The `tabs` permission is not used. Host access is only the content script match 
 
 ## Requirements
 
-Manifest V3 event page. Firefox 111 or later (`browser.search.query`). Extension id: `doubleclicksearch@copan31.github.io`.
+Manifest V3 event page. Firefox 140 or later (`browser.search.query`). Extension id: `doubleclicksearch@copan31.github.io`.
 
 ## Check
 
