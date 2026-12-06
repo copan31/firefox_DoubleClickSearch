@@ -2,6 +2,12 @@
 
 Search selected text in a new tab with Firefox's default search engine.
 
+この掲載は、作者（GitHub: copan31）が旧 AMO アカウントにアクセスできなくなったため、同じ作者が新しいアカウントから再公開した後継です。
+
+This is the successor listing, re-published by the same author (GitHub: copan31), because the old AMO account became inaccessible.
+
+Firefox Add-ons: (link added after publication)
+
 ## Usage
 
 1. Select text by dragging, or select text inside a text field.
@@ -18,9 +24,7 @@ The `tabs` permission is not used. Host access is only the content script match 
 
 ## Requirements
 
-Manifest V3 event page. Firefox 111 or later (`browser.search.query`). Extension id: `doubleClickSearch@gmail.com`.
-
-Add-on listing: https://addons.mozilla.org/firefox/addon/doubleclicksearch/
+Manifest V3 event page. Firefox 140 or later (`browser.search.query`). Extension id: `doubleclicksearch@copan31.github.io`.
 
 ## Check
 
