@@ -6,7 +6,7 @@ Search selected text in a new tab with Firefox's default search engine.
 
 This is the successor listing, re-published by the same author (GitHub: copan31), because the old AMO account became inaccessible.
 
-Firefox Add-ons: (link added after publication)
+Firefox Add-ons: https://addons.mozilla.org/ja/firefox/addon/doubleclicksearch-copan31/
 
 ## Usage
 
